@@ -1,0 +1,12 @@
+{
+  "name": "Puter",
+  "source": "https://puter.com/",
+  "docker_image": "heyputer/puter:main",
+  "version": "main",
+  "repository": "https://github.com/waskevin/tnas-app-puter",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "submission_status": "not_submitted"
+}

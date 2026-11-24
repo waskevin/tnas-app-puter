@@ -1,0 +1,6 @@
+services:
+  puter:
+    image: heyputer/puter:main
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
