@@ -1,0 +1,14 @@
+{
+  "number": 86,
+  "name": "Puter",
+  "dual_arch": true,
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "evidence": "http_screenshot",
+  "screenshot_path": "precheck-screenshots/puter/x86_64/run.png",
+  "precheck_status": "http_ok",
+  "runtime_note": "x86_64 container started with writable runtime volume and returned HTTP 200 on port 40630; Puter landing page screenshot captured",
+  "submission_status": "not_submitted"
+}
